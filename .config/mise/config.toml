@@ -8,3 +8,7 @@ run = "echo hello pandineer"
 [tasks."herdr:server:stop"]
 description = "herdrのserverを停止する"
 run = "herdr server stop"
+
+[tasks.markdown-viwer-name]
+description = "markdownファイルのビューワーのコマンド名何だっけ"
+run = "echo leaf"
